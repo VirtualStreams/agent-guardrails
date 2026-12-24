@@ -1,0 +1,2 @@
+UNAVAILABLE: no unguarded run was performed.
+Reason: this checkout contains no ticket runner, eight ticket fixtures, database/order fixtures, or live ShelfSwap queue/tool endpoint. The repository only provides a fallback tool catalog and guardrail unit tests. No raw unguarded ticket output exists to save.
